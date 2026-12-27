@@ -1,0 +1,11 @@
+# Lean 4 / Lake
+.lake/
+lake-packages/
+
+# Standalone compiled Lean artifacts
+*.olean
+*.olean.*
+*.ilean
+
+# macOS
+.DS_Store
