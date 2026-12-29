@@ -2,7 +2,7 @@ inductive Coin where
   | heads
   | tails
 
-def turnOver : Coin -> Coin
+def turnOver : Coin → Coin
   | .heads => .tails
   | .tails => .heads
 
@@ -15,12 +15,12 @@ inductive Light where
   | yellow
   | green
 
-def next : Light -> Light
+def next : Light → Light
   | .red => .green
   | .green => .yellow
   | .yellow => .red
 
-def canGo : Light -> Bool
+def canGo : Light → Bool
   | .green => true
   | _ => false
 
@@ -74,7 +74,7 @@ example (o : Order) : price o = o.items * 3 ∨ price o = o.items * 3 + 5 := by
 
 -- exercise 4
 
-def lastOr (d : Nat) : List Nat -> Nat
+def lastOr (d : Nat) : List Nat → Nat
   | [] => d
   | xs => xs.getLast!
 

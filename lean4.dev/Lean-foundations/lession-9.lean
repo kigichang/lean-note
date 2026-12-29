@@ -3,12 +3,12 @@ inductive Mode where
   | warm
   | bright
 
--- def isOn : Mode -> Bool
+-- def isOn : Mode → Bool
 --   | .off => false
 --   | .warm => true
 --   | .bright => true
 
-def isOn : Mode -> Bool
+def isOn : Mode → Bool
   | .off => false
   | _ => true
 
@@ -27,7 +27,7 @@ def isOnMatch (m :Mode) : Bool :=
 
 #eval isOn .warm  -- true
 
-def isOnShort : Mode -> Bool
+def isOnShort : Mode → Bool
   | .off => false
   | _ => true
 
@@ -36,7 +36,7 @@ inductive Ticket where
   | single (price : Nat)
   | group (people price : Nat)
 
-def cost : Ticket -> Nat
+def cost : Ticket → Nat
   | .free => 0
   | .single price => price
   | .group people price => people * price
@@ -47,7 +47,7 @@ inductive Door where
   | opened
   | closed
 
-def toogle : Door -> Door
+def toogle : Door → Door
   | .opened => .closed
   | .closed => .opened
 
@@ -55,7 +55,7 @@ example : toogle .opened = .closed := by rfl
 
 -- exercise 1
 
-def advance : Mode -> Mode
+def advance : Mode → Mode
   | .off => .warm
   | .warm => .bright
   | .bright => .off
@@ -75,7 +75,7 @@ inductive Suit where
   | clubs
   | spades
 
-def isRed : Suit -> Bool
+def isRed : Suit → Bool
   | .hearts | .diamonds => true
   | _ => false
 
@@ -94,7 +94,7 @@ inductive Shape where
   | circle (r : Nat)
   | rect (w h : Nat)
 
-def area : Shape -> Nat
+def area : Shape → Nat
   | .circle r => 3 * r * r
   | .rect w h => w * h
 

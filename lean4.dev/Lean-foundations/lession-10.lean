@@ -5,7 +5,7 @@
 -- `::` : read it from right to left
 example : [5, 8, 2] = 5 :: 8 :: 2 :: [] := by rfl
 
-def doubleFirst : List Nat -> List Nat
+def doubleFirst : List Nat → List Nat
   | [] => []
   | x :: rest => (2 * x) :: rest
 
@@ -23,7 +23,7 @@ def describe (o : Option Nat) : String :=
   | some _ => "a value"
   | none => "nothing"
 
-def firstOrZero : List Nat -> Nat
+def firstOrZero : List Nat → Nat
   | [] => 0
   | x :: _ => x
 
@@ -33,7 +33,7 @@ def firstOrZero : List Nat -> Nat
 
 -- exercise 1
 
-def firstItem : List Nat -> Option Nat
+def firstItem : List Nat → Option Nat
   | [] => none
   | x :: _ => some x
 
